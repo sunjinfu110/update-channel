@@ -1,8 +1,8 @@
 {
-  "app": "fastgithub",
-  "_comment": "FastGithub 更新通道：repo 绑定 yuan71058/update-channel，manifestUrls 只保留规范化地址（raw + Release 回退），镜像由客户端统一套一次",
+  "app": "demo-app",
+  "_comment": "示例更新通道：repo 绑定 sunjinfu110/update-channel，manifestUrls 只保留规范化地址（raw + Release 回退），镜像由客户端统一套一次",
   "_giteeExample": "https://gitee.com/<owner>/<repo>/raw/main/latest.json",
-  "repo": "yuan71058/update-channel",
+  "repo": "sunjinfu110/update-channel",
   "tagPrefix": "v",
   "channel": "stable",
   "preferMirror": true,
@@ -22,8 +22,8 @@
     "https://ghproxy.net"
   ],
   "manifestUrls": [
-    "https://raw.githubusercontent.com/yuan71058/update-channel/main/latest.json",
-    "https://github.com/yuan71058/update-channel/releases/latest/download/latest.json"
+    "https://raw.githubusercontent.com/sunjinfu110/update-channel/main/latest.json",
+    "https://github.com/sunjinfu110/update-channel/releases/latest/download/latest.json"
   ],
   "assetPattern": "{app}_{platform}.{ext}",
   "requireSignature": false,

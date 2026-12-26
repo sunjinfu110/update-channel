@@ -29,7 +29,7 @@ import (
 // ---------- 配置：换成你自己的仓库即可 ----------
 
 const (
-	repo = "yuan71058/update-channel"
+	repo = "sunjinfu110/update-channel"
 )
 
 // ghgo.de5.net 为默认加速镜像，永远第一个尝试；其余按顺序回退。
